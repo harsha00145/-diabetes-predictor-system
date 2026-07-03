@@ -1,0 +1,42 @@
+{
+  "selection_note": "Model selection prioritizes test recall first, then ROC-AUC and F1, because false negatives are riskier in diabetes screening.",
+  "best_model": "Logistic Regression",
+  "models": {
+    "Logistic Regression": {
+      "cv_accuracy": 0.7703451952552313,
+      "cv_precision": 0.6517557896439884,
+      "cv_recall": 0.7383167220376523,
+      "cv_f1": 0.6909298654770402,
+      "cv_roc_auc": 0.8421013289036544,
+      "test_accuracy": 0.7467532467532467,
+      "test_precision": 0.6119402985074627,
+      "test_recall": 0.7592592592592593,
+      "test_f1": 0.6776859504132231,
+      "test_roc_auc": 0.8201851851851852
+    },
+    "Random Forest": {
+      "cv_accuracy": 0.7540317206450753,
+      "cv_precision": 0.646692377412802,
+      "cv_recall": 0.6588039867109634,
+      "cv_f1": 0.6513256401114,
+      "cv_roc_auc": 0.8327491694352158,
+      "test_accuracy": 0.7337662337662337,
+      "test_precision": 0.6140350877192983,
+      "test_recall": 0.6481481481481481,
+      "test_f1": 0.6306306306306306,
+      "test_roc_auc": 0.8285185185185185
+    },
+    "Gradient Boosting": {
+      "cv_accuracy": 0.758909769425563,
+      "cv_precision": 0.6857060095610588,
+      "cv_recall": 0.5841638981173866,
+      "cv_f1": 0.6280388101747026,
+      "cv_roc_auc": 0.8263939645625692,
+      "test_accuracy": 0.7272727272727273,
+      "test_precision": 0.6304347826086957,
+      "test_recall": 0.5370370370370371,
+      "test_f1": 0.58,
+      "test_roc_auc": 0.8114814814814815
+    }
+  }
+}

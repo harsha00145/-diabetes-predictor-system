@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+streamlit*.log
+
+# Local environment. Recreate with README setup steps.
+venv/
